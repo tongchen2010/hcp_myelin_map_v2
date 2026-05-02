@@ -1,0 +1,8 @@
+PLACEHOLDER — replace with your actual T2-SPACE.
+
+The real file should be a NIfTI volume with substring "t2_spc" (preferred), e.g.:
+    SUB-EXAMPLE_t2_spc_ns_sag_p2_iso_<scan_date>_<series>.nii.gz
+
+Or, fallback substrings: "t2*spc" / "T2*" — the first matching .nii.gz wins.
+
+When the real .nii.gz is in this directory, delete this placeholder.

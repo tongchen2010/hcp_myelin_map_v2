@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Pipeline outputs (machine-local, large, often contain patient data)
+**/derivatives/
+**/rawdata/
+
+# Allow the sample subject directory and its README
+!samples/rawdata/
+!samples/rawdata/**
+
+# Heavy / scratch data
+*.nii
+*.nii.gz
+*.mgz
+*.lta
+*.surf.gii
+*.func.gii
+*.shape.gii
+*.dscalar.nii
+*.vtp
+*.mat
+
+# Don't ignore the placeholder text files
+!**/*PLACEHOLDER*.nii.gz.txt

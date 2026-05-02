@@ -1,0 +1,6 @@
+PLACEHOLDER — replace with your actual T1.
+
+The real file should be a NIfTI volume named with the substring "MPRAGE", e.g.:
+    SUB-EXAMPLE_MPRAGE_ADNI_P2_<scan_date>_<series>.nii.gz
+
+When the real .nii.gz is in this directory, delete this placeholder.
